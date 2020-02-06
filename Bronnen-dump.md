@@ -1,0 +1,3 @@
+- iconen: https://thenounproject.com/photo3idea/collection/food-dessert-solid/?i=1869810
+- Achtergrond svg: https://css-tricks.com/snippets/svg/svg-patterns/
+- nth-of-type: https://css-tricks.com/almanac/selectors/n/nth-of-type/
