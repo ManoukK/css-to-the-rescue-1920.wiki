@@ -5,3 +5,4 @@
 
 ### experimenten
 - Je kan zelfs animated cursors maken https://codepen.io/Jan-Timon/pen/amkLWL
+- Hier vond ik hoe je flip cards kan maken https://css-tricks.com/almanac/properties/b/backface-visibility/ en deze site hielp mij verder https://www.w3schools.com/howto/howto_css_flip_card.asp
