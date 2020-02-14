@@ -1,6 +1,6 @@
 <details>
-<summary> SVG hover, :not(:hover) </summary>
-
+<summary> SVG hover :not(:hover) </summary>
+### Hoe ik begon 
 De titel vakjes zijn svg rects. Deze heb ik in dit online programmatje gemaakt https://editor.method.ac/
 Het kwam met allemaal ID's. Deze heb ik er afgehaald en heb ik de rects geselecteerd door deze selector (https://css-tricks.com/almanac/selectors/n/nth-of-type/)
 ```css
@@ -61,6 +61,7 @@ nav path:nth-of-type(1n):not(:hover) {
 
 <details> 
 <summary> Achtergrond met svg elementen </summary>
+### Een patroon van svg
 Hier heb ik het voorbeeld van: https://css-tricks.com/snippets/svg/svg-patterns/
 
 Ik wilde een achtergrond maken met svg circles waarbij elke circle een kleur krijgt als je eroverheen hoverd. Helaas lukt het hoveren niet maar ik wil wel even laten zien hoe je een svg achtergrond maakt.  
