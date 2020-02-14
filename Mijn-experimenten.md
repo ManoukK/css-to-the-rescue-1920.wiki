@@ -115,6 +115,9 @@ De text ziet er nu zo uit:
 
 ### Background clip met tekst en img
 
+Dit idee kreeg ik van Vasilis toen ik met hem over dit idee praatte.
+Hier word uitgelegd hoe dat werk, ook met tekst https://css-tricks.com/almanac/properties/b/background-clip/ daar heb ik veel aan gehad!
+
 Zoals het effect hierboven met de text en svg wilde ik dit toch proberen zonder svg. Dat heb ik op deze manier gedaan. Eerst geef ik aan alle teksten binnen de article aan dat de achtergrond img bieten salade moet zijn. 
 
 En vervolgens om dit effect te creëren zet ik de color op transparant en gebruik ik background-clip met text zodat de teksten een soort mask krijgen met daarin de foto. Eigenlijk word de achtergrond en de teksten omgedraaid en krijgt de achtergrond de vorm van de tekst. 
