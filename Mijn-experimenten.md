@@ -1,5 +1,5 @@
 <details>
-<summary> SVG hover :not(:hover) </summary>
+<summary>SVG hover :not(:hover) </summary>
 
 ### Hoe ik begon 
 
@@ -88,7 +88,7 @@ Het werkt niet omdat het patroon in de rect word gekopieerd. Je kan de cirkel in
 </details> 
 
 <details> 
-<summary> SVG text pattern </summary>
+<summary>SVG text pattern </summary>
 
 ### Een patroon voor de fill van een text
 Ik wilde een foto die de text zou vullen. Dit effect had ik hier gevonden: https://codepen.io/yoksel/full/fsdbu/ 
