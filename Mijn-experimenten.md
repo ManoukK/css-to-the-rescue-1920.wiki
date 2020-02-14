@@ -108,5 +108,52 @@ Voor het gemak heb ik even alle styling in de html gezet.
 De text ziet er nu zo uit: 
 
 ![Schermafbeelding 2020-02-14 om 12 06 26](https://user-images.githubusercontent.com/45541885/74526202-26b3f900-4f23-11ea-994c-97e366e19a59.png)
-
 </details>
+
+<details> 
+<summary>Background clip</summary> 
+### Background clip met tekst en img
+
+Zoals het effect hierboven met de text en svg wilde ik dit toch proberen zonder svg. Dat heb ik op deze manier gedaan. Eerst geef ik aan alle teksten binnen de article aan dat de achtergrond img bieten salade moet zijn. 
+
+En vervolgens om dit effect te creëren zet ik de color op transparant en gebruik ik background-clip met text zodat de teksten een soort mask krijgen met daarin de foto. Eigenlijk word de achtergrond en de teksten omgedraaid en krijgt de achtergrond de vorm van de tekst. 
+
+De achtergrond foto kan je wel gewoon stijlen zoals ik dat heb gedaan met cover en position center. 
+``` css
+section:nth-of-type(1) div:nth-of-type(1) > article > *{
+  background-image: url("/img/bietensalade.jpg");
+}
+
+section article > * {
+  font-size: 1.5em;
+  font-weight: 900;
+  background-size: cover;
+  background-position: center;
+  color: transparent;
+  -webkit-background-clip: text;
+}
+```
+De teksten zien er nu zo uit: 
+
+![Schermafbeelding 2020-02-14 om 13 02 11](https://user-images.githubusercontent.com/45541885/74530411-3c78ec80-4f2a-11ea-847a-085faaf5ba20.png)
+
+Het nadeel wel hieraan is dat de foto voor elke tekst weer opnieuw erin gezet word (elke tekst heeft zijn eigen achtergrond met een foto) waardoor de achtergrond foto niet lekker overloopt op verschillende teksten. Dat is hier ook goed te zien. Bij svg heb je dat niet. Toch vind ik dit niet storend en ik heb veel tijd bespaard met deze functie. Anders moest ik overal svg'tjes van maken met een pattern en tekst erin. 
+
+### Hover state
+Als je over het kaartje heen hovert heb ik dat de tekst nu wit word en de achtergrond word veranderd naar het eten. Dit was niet heel moeilijk om te doen maar wil het wel even laten zien
+
+```css
+section:nth-of-type(1) div:nth-of-type(1):hover > article {
+  background-image: url("/img/bietensalade.jpg");
+}
+
+section div:hover > article > * {
+  color: var(--white);
+}
+
+```
+Met hover ziet het er dan zo uit, wat ik heel leuk vond!
+
+![Schermafbeelding 2020-02-14 om 13 04 56](https://user-images.githubusercontent.com/45541885/74530565-a09bb080-4f2a-11ea-96fe-2ce7908a306b.png)
+
+</details> 
