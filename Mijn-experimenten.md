@@ -221,6 +221,11 @@ Deze proportie is vrij simpel. Je kan het aantal ruimte tussen elke letter aange
 letter-spacing: 0.20em;
 ```
 
+![Schermafbeelding 2020-02-14 om 13 46 38](https://user-images.githubusercontent.com/45541885/74533673-5f0f0380-4f32-11ea-85eb-5ba3e9d72ce0.png)
+
+![Schermafbeelding 2020-02-14 om 13 46 32](https://user-images.githubusercontent.com/45541885/74533660-59b1b900-4f32-11ea-9e01-e7169d937ca2.png)
+
+
 Toen ik dit ontdekte leek het mij ook heel leuk om daar een animatie van te maken die heen en weer beweegt. Ik heb een aantal animaties gemaakt die ik leuk vond om te proberen. De animaties zijn best houterig dus daar moet ik later nog even naar kijken!
 
 Hier roep ik de animatie aan. Door alternate te gebruiken gaat de animatie niet van 0 naar 100 en vervolgens weer naar 0 maar dan gaat de animatie van 0 naar 100 en dan van 100 weer naar 0.
