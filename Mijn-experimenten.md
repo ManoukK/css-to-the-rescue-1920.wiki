@@ -1,4 +1,4 @@
-### De titel en de vakjes er omheen 
+## De titel en de vakjes er omheen 
 De titel vakjes zijn svg rects. Deze heb ik in dit online programmatje gemaakt https://editor.method.ac/
 Het kwam met allemaal ID's. Deze heb ik er afgehaald en heb ik de rects geselecteerd door deze selector (https://css-tricks.com/almanac/selectors/n/nth-of-type/)
 ```css
@@ -33,6 +33,7 @@ body > header rect:nth-of-type(3n) {
 
 ![Schermafbeelding 2020-02-06 om 15 28 07](https://user-images.githubusercontent.com/45541885/73945948-6a8c7a00-48f5-11ea-8300-7a1ed80f236d.png)
 
+### Animatie op de hover
 Ik heb er ook een hover overheen gezet die de fill aanpast. En met een :not(:hover) zorg ik er weer voor dat er een animatie gestart word zodra er geen hover op zit. Dit vind ik heel leuk en geeft ook een leuk effect!
 
 Ik had het ook op kunnen lossen door de :not(:hover) niet te gebruiken en een delay op de normale hover te zetten. Dit had ik ook geprobeerd maar ik wilde juist dat de animatie alleen begon als ik van het element af hoverde. 
