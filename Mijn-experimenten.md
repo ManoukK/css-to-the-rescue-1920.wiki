@@ -159,5 +159,29 @@ section div:hover > article > * {
 Met hover ziet het er dan zo uit, wat ik heel leuk vond!
 
 ![Schermafbeelding 2020-02-14 om 13 04 56](https://user-images.githubusercontent.com/45541885/74530565-a09bb080-4f2a-11ea-96fe-2ce7908a306b.png)
-
 </details> 
+
+<details>
+<summary></summary>
+
+### Cursor styling
+
+Toen ik door de almanac aan het scrollen was, zag ik dat je ook je cursor kan stijlen: https://css-tricks.com/almanac/properties/c/cursor/
+
+Dit wilde ik ook heel graag toepassen. Ik kreeg het idee om emoji's te gebruiken, zoals ze dat ook doen in het voorbeeld. Ik wilde dat je per section een emoji krijgt als cursor die aanslaat op het onderwerp van de section. Voor de cursor kan je alleen gebruik maken van png.
+
+Hier haalde ik de emoji's vandaan: http://getemoji.com/ 
+
+Dit is de code die ik ervoor heb geschreven en dat 4 keer, voor elke section een andere cursor. Auto achter de bron zorgt voor een fallback. Ik heb dit op auto gezet zodat de cursor dan weer normaal functioneert
+```css
+section:nth-of-type(1):hover{
+  cursor: url("/img/cursorSoup.png"), auto;
+}
+```
+Helaas kan ik er geen screenshot van maken dus als je dat wilt zien zou je de site moeten bekijken. 
+
+Ik zag ook dat je de cursor uit kan zetten door cursor: hidden. Misschien wil ik hier ook wat mee doen maar ik zag ook dat je de cursor kan animeren, wat mij misschien nog leuker lijkt!
+- https://codepen.io/Jan-Timon/pen/amkLWL
+- https://css-tricks.com/forums/topic/animated-cursor/
+
+</details>
