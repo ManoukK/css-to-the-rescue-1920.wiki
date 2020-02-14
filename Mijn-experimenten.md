@@ -208,5 +208,61 @@ section > div {
 ![Schermafbeelding 2020-02-14 om 13 31 05](https://user-images.githubusercontent.com/45541885/74531967-5b797d80-4f2e-11ea-9a8e-f05942f1f285.png)
 
 Dit wist ik allemaal niet meer vooral omdat we bij blok web met grid moesten werken dus ik ben wel blij dat ik dit heb toegepast. 
+</details>
+
+<details>
+<summary>Letter spacing</summary>
+
+### Letter spacing
+Ik kwam via de almanac er ook achter dat je ook de letter spacing kan aanpassen van tekst. Dit vond ik een leuke kleine toevoeging om hiermee te spelen. https://css-tricks.com/almanac/properties/l/letter-spacing/
+
+Deze proportie is vrij simpel. Je kan het aantal ruimte tussen elke letter aangeven en dan word dat gedaan. Je kan plus waardes maar ook min waardes meegeven. 
+```css
+letter-spacing: 0.20em;
+```
+
+Toen ik dit ontdekte leek het mij ook heel leuk om daar een animatie van te maken die heen en weer beweegt. Ik heb een aantal animaties gemaakt die ik leuk vond om te proberen. De animaties zijn best houterig dus daar moet ik later nog even naar kijken!
+
+Hier roep ik de animatie aan. Door alternate te gebruiken gaat de animatie niet van 0 naar 100 en vervolgens weer naar 0 maar dan gaat de animatie van 0 naar 100 en dan van 100 weer naar 0.
+```css
+header:last-of-type:hover h2 {
+  text-align: center;
+  animation: letterspacing 3s infinite alternate;
+}
+```
+
+Dit zijn de animaties die ik heb geprobeerd:
+
+#### Een liniare animatie
+```css
+@keyframes letterspacing {
+  from {letter-spacing: -0.63em;}
+  to {letter-spacing: 0.20em;}
+}
+```
+
+#### Een liniare animatie (proberen te maken zonder alternate)
+```css
+@keyframes letterspacing {
+  0% {letter-spacing: 0em;}
+  45% {letter-spacing: -0.63em;}
+  100% {letter-spacing: 0.20em;}
+}
+```
+
+#### Een puls effect
+```css
+@keyframes letterspacing {
+  0% {letter-spacing: -0.63em;}
+  10% {letter-spacing: -0.43em;}
+  20% {letter-spacing: -0.63em;}
+
+  70% {letter-spacing: 0.20em;}
+  90% {letter-spacing: 0.10em;}
+  100% {letter-spacing: 0.20em;}
+}
+```
+
+De laatste heb ik in mijn code gehouden
 
 </details>
