@@ -162,9 +162,9 @@ Met hover ziet het er dan zo uit, wat ik heel leuk vond!
 </details> 
 
 <details>
-<summary></summary>
+<summary>Cursor styling</summary>
 
-### Cursor styling
+### Cursor styling met emoji
 
 Toen ik door de almanac aan het scrollen was, zag ik dat je ook je cursor kan stijlen: https://css-tricks.com/almanac/properties/c/cursor/
 
@@ -180,6 +180,7 @@ section:nth-of-type(1):hover{
 ```
 Helaas kan ik er geen screenshot van maken dus als je dat wilt zien zou je de site moeten bekijken. 
 
+### Cursor styling met animatie
 Ik zag ook dat je de cursor uit kan zetten door cursor: hidden. Misschien wil ik hier ook wat mee doen maar ik zag ook dat je de cursor kan animeren, wat mij misschien nog leuker lijkt!
 - https://codepen.io/Jan-Timon/pen/amkLWL
 - https://css-tricks.com/forums/topic/animated-cursor/
