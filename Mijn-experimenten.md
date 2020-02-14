@@ -1,5 +1,6 @@
 <details>
 <summary> SVG hover, :not(:hover) </summary>
+
 De titel vakjes zijn svg rects. Deze heb ik in dit online programmatje gemaakt https://editor.method.ac/
 Het kwam met allemaal ID's. Deze heb ik er afgehaald en heb ik de rects geselecteerd door deze selector (https://css-tricks.com/almanac/selectors/n/nth-of-type/)
 ```css
@@ -33,7 +34,6 @@ body > header rect:nth-of-type(3n) {
 ```
 
 ![Schermafbeelding 2020-02-06 om 15 28 07](https://user-images.githubusercontent.com/45541885/73945948-6a8c7a00-48f5-11ea-8300-7a1ed80f236d.png)
-</details>
 
 ### Animatie op de hover
 Ik heb er ook een hover overheen gezet die de fill aanpast. En met een :not(:hover) zorg ik er weer voor dat er een animatie gestart word zodra er geen hover op zit. Dit vind ik heel leuk en geeft ook een leuk effect!
@@ -57,8 +57,10 @@ nav path:nth-of-type(1n):not(:hover) {
   to {fill: var(--black);}
 }
 ```
+</details>
 
-## Achtergrond met svg elementen
+<details> 
+<summary> Achtergrond met svg elementen </summary>
 Hier heb ik het voorbeeld van: https://css-tricks.com/snippets/svg/svg-patterns/
 
 Ik wilde een achtergrond maken met svg circles waarbij elke circle een kleur krijgt als je eroverheen hoverd. Helaas lukt het hoveren niet maar ik wil wel even laten zien hoe je een svg achtergrond maakt.  
@@ -78,5 +80,5 @@ Deze code is niet heen netjes maar je maakt in svg een pattern met 1 circle erin
 Het werkt niet omdat het patroon in de rect word gekopieerd. Je kan de cirkel in de patroon niet met je muis aanspreken omdat het eigelijk maar 1 cirkel is. Ook al lijkt dat niet zo. Zo ziet het er in de inspector uit: 
 
 ![Schermafbeelding 2020-02-14 om 11 44 06](https://user-images.githubusercontent.com/45541885/74524550-87d9cd80-4f1f-11ea-8c41-76067eefe606.png)
-
+</details> 
 
