@@ -347,6 +347,53 @@ Dit zijn de verschillende effecten:
 ### Custom scrollbar met kleur of foto's!
 Weer via de almanac kwam ik erachter dat je ook de scrollbar kon aanpassen. Hier heb ik ook mee gespeeld. In de vakantie wil ik nog passende afbeeldingen maken die ik erin kan zetten. 
 
+Omdat de scrollbar geen html is, spreek je het in je css iets anders aan dan normaal. 
 
+Dit is mijn uiteindelijke code:
 
+Hiermee kan je de grootte aanpassen van je scrollbar. Je definieert hier dan ook de hele scrollbar.
+```css
+::-webkit-scrollbar {
+  width: 30px;
+}
+```
+
+Hier spreek je de balk van de scrollbar aan, de achtergrond van de bar. Je kan hier kleuren aangeven maar ook foto's. Met de box-shadow (inset) geef je de bar een 3d effect. Dit heb ik later niet nodig maar ik heb het er nu even op gelaten.
+```css
+::-webkit-scrollbar-track {
+  box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
+  border-radius: 50px;
+  background-image: url("/img/borrelplank.jpg");
+}
+```
+
+Op deze manier spreek je het balkje aan wat bij elke scroll meebeweegt. Dat heet blijkbaar een thumb. Ook hier kan je kleuren en foto's in plaatsen. 
+```css
+::-webkit-scrollbar-thumb {
+  border-radius: 50px;
+  background-image: url("/img/bietensalade.jpg");
+  background-size: cover;
+}
+```
+
+De scrollbar luistert ook naar hover. Dat wist ik helemaal niet maar hier ga ik zeker wat mee doen. Om te testen had ik er een gradient op gezet om te testen hoe het werkt met kleuren. 
+```css
+::-webkit-scrollbar-thumb:hover {
+  background-image: radial-gradient(
+    #f886a8 20%,
+    #fe8d6f 30%,
+    #fdc453 40%,
+    #dfdd6c 50%,
+    #a0dde0 60%,
+    white 70%
+  )
+}
+```
+Op dit moment ziet mijn scrollbar er zo uit. Het is nog niet heel mooi maar ik wilde alles even testen met foto's en kleuren. 
+
+#### Zonder hover
+![Schermafbeelding 2020-02-14 om 15 33 22](https://user-images.githubusercontent.com/45541885/74540034-5cff7180-4f3f-11ea-9f52-1fb429bdfc8f.png)
+
+#### Met hover 
+![Schermafbeelding 2020-02-14 om 15 33 54](https://user-images.githubusercontent.com/45541885/74540076-70124180-4f3f-11ea-880f-d111460db262.png)
 </details>
