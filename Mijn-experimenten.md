@@ -1,7 +1,4 @@
-### Mijn opzet
-De html die ik gebruik heb ik van de gihub cmd minor. Het is een menu kaart. De items op de kaart zelf heb ik aangepast naar dingen die ik zelf leuk vind. Ik heb nu vier categorieën. Voorgerechten, Pizza's, spaghetti en toetjes. Eerst ben ik begonnen met de titel. 
-
-### De titel
+### De titel en de vakjes er omheen 
 De titel vakjes zijn svg rects. Deze heb ik in dit online programmatje gemaakt https://editor.method.ac/
 Het kwam met allemaal ID's. Deze heb ik er afgehaald en heb ik de rects geselecteerd door deze selector (https://css-tricks.com/almanac/selectors/n/nth-of-type/)
 ```css
@@ -35,6 +32,28 @@ body > header rect:nth-of-type(3n) {
 ```
 
 ![Schermafbeelding 2020-02-06 om 15 28 07](https://user-images.githubusercontent.com/45541885/73945948-6a8c7a00-48f5-11ea-8300-7a1ed80f236d.png)
+
+Ik heb er ook een hover overheen gezet die de fill aanpast. En met een :not(:hover) zorg ik er weer voor dat er een animatie gestart word zodra er geen hover op zit. Dit vind ik heel leuk en geeft ook een leuk effect!
+
+Ik had het ook op kunnen lossen door de :not(:hover) niet te gebruiken en een delay op de normale hover te zetten. Dit had ik ook geprobeerd maar ik wilde juist dat de animatie alleen begon als ik van het element af hoverde. 
+
+```css
+nav path:nth-of-type(1n):hover {
+  fill: var(--pink);
+}
+
+nav path:nth-of-type(1n):not(:hover) {
+  animation-duration: 10s;
+  animation-name: pinkToBlack;
+}
+
+@keyframes pinkToBlack {
+  from {fill: var(--pink);
+        color: var(--pink);
+  }
+  to {fill: var(--black);}
+}
+```
 
 ### Achtergrond met svg elementen
 Ik wilde een achtergrond maken met svg circles waarbij elke circle een kleur krijgt als je eroverheen hoverd. Helaas lukt het hoveren niet maar ik wil wel even laten zien hoe je een svg achtergrond maakt.  
