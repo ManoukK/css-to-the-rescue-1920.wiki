@@ -57,6 +57,8 @@ nav path:nth-of-type(1n):not(:hover) {
 ```
 
 ## Achtergrond met svg elementen
+Hier heb ik het voorbeeld van: https://css-tricks.com/snippets/svg/svg-patterns/
+
 Ik wilde een achtergrond maken met svg circles waarbij elke circle een kleur krijgt als je eroverheen hoverd. Helaas lukt het hoveren niet maar ik wil wel even laten zien hoe je een svg achtergrond maakt.  
 
 Deze code is niet heen netjes maar je maakt in svg een pattern met 1 circle erin. Dan maak je daaronder een rect. In de rect zet je fill op het patroon wat je daarboven hebt gemaakt en nu word de rect gevuld met cirkels.  
@@ -70,8 +72,9 @@ Deze code is niet heen netjes maar je maakt in svg een pattern met 1 circle erin
 ```
 ![Schermafbeelding 2020-02-06 om 11 53 01](https://user-images.githubusercontent.com/45541885/73938280-39a54880-48e7-11ea-90b9-10c3088afa88.png)
 
-Hier heb ik het voorbeeld van: https://css-tricks.com/snippets/svg/svg-patterns/
-
 ### Waarom werkt de hover niet?
-Het werkt niet omdat het patroon in de rect word gekopieerd. Je kan de cirkel in de patroon niet met je muis aanspreken omdat het eigelijk maar 1 cirkel is. Ook al lijkt dat niet zo. 
+Het werkt niet omdat het patroon in de rect word gekopieerd. Je kan de cirkel in de patroon niet met je muis aanspreken omdat het eigelijk maar 1 cirkel is. Ook al lijkt dat niet zo. Zo ziet het er in de inspector uit: 
+
+![Schermafbeelding 2020-02-14 om 11 44 06](https://user-images.githubusercontent.com/45541885/74524550-87d9cd80-4f1f-11ea-8c41-76067eefe606.png)
+
 
