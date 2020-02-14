@@ -397,3 +397,123 @@ Op dit moment ziet mijn scrollbar er zo uit. Het is nog niet heel mooi maar ik w
 #### Met hover 
 ![Schermafbeelding 2020-02-14 om 15 33 54](https://user-images.githubusercontent.com/45541885/74540076-70124180-4f3f-11ea-880f-d111460db262.png)
 </details>
+
+<details> 
+<summary>Bubbel animatie met svg</summary>
+
+### (Mislukte) bubbel animatie
+Ik kwam deze bubbel animatie tegen en wilde het graag ook proberen https://codepen.io/matchboxhero/pen/LzdgOv?editors=1100
+Helaas is het helemaal niet gelukt. Ik snapte op een gegeven moment helemaal niet meer waar ik mee bezig was en als ik wat probeerde deed css weer iets wat ik niet verwachtte. 
+
+Eerst had ik in html de structuur nagemaakt 
+```html
+<svg>
+	<g>
+		<g transform="translate(0 900)">
+			<circle/>
+		</g>
+	</g>
+
+	<g>
+		<g transform="translate(0 900)">
+			<circle/>
+		</g>
+	</g>
+
+	<g>	
+		<g transform="translate(0 900)">		
+			<circle/>
+		</g>
+	</g>
+
+	<g>
+		<g transform="translate(0 900)">
+			<circle/>
+		</g>
+	</g>
+</svg> 
+```
+
+Vervolgens ben ik verder gegaan in css. Ik had de animatie gepakt en deze in keyframes gezet. 
+```css
+@keyframes up {
+  0% {
+    opacity: 0;
+  }
+  10%, 90% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+}
+```
+
+Daarna zorgde ik ervoor dat de svg goed stond in de html
+```css
+body > svg {
+  background-color: var(--blue);
+  width: 100%;
+  height: 3em;
+  position: absolute;
+  margin: -3.3em 0em 0em -3.5em;
+}
+```
+
+Daarna ging ik alle cirkels een waarde meegeven. Ik denk dat het hier mis is gegaan.
+```css
+body > svg > g:nth-of-type(1) circle:nth-of-type(1) {
+  cx: 50;
+  cy: 25;
+  r: 8;
+}
+
+body > svg > g:nth-of-type(1) circle:nth-of-type(2) {
+  cx: 10;
+  cy: 25;
+  r: 10;
+}
+
+body > svg > g:nth-of-type(1) circle:nth-of-type(3) {
+  cx: 1;
+  cy: 25;
+  r: 3;
+}
+
+body > svg > g:nth-of-type(1) circle:nth-of-type(4) {
+  cx: 20;
+  cy: 25;
+  r: 20;
+}
+```
+
+Het gekke is, is dat het wel lukte met 1 cirkel. Ik kreeg ook animatie alleen wanneer ik een extra cirkel toevoegde ging het mis. Eerst zaten de twee cirkels op elkaar waardoor je eigenlijk weer 1 cirkel zag. Als ik de tweede wilde verschuiven gebeurde er niks. Wat ik ook probeerde niks veranderde. 
+
+Ik heb ook alles los proberen te stijlen en dit gaf ook geen effect. 
+
+```css
+body > svg > g:nth-of-type(1) circle {
+  stroke: var(--white);
+  stroke-width: var(--thinStroke);
+  fill: none;
+  cx: 35px; 
+  cy: 35px;
+  r: 10px;
+} 
+
+body > svg g:nth-of-type(2) circle {
+  stroke: var(--white);
+  stroke-width: var(--thinStroke);
+  fill: none;
+  cx: 15px; 
+  cy: 15px;
+  r: 5px;
+}
+```
+
+Op de g moest ik de animatie zetten. Mijn eerste fout was dat ik dat deed op de cirkels maar zelfs als ik dit aanpaste gebeurde er nog steeds niks. 
+
+Toen heb ik het maar op gegeven.
+
+</details>
