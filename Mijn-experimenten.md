@@ -63,7 +63,9 @@ nav path:nth-of-type(1n):not(:hover) {
 
 <details> 
 <summary> Achtergrond met svg elementen </summary>
+
 ### Een patroon van svg
+
 Hier heb ik het voorbeeld van: https://css-tricks.com/snippets/svg/svg-patterns/
 
 Ik wilde een achtergrond maken met svg circles waarbij elke circle een kleur krijgt als je eroverheen hoverd. Helaas lukt het hoveren niet maar ik wil wel even laten zien hoe je een svg achtergrond maakt.  
@@ -85,3 +87,26 @@ Het werkt niet omdat het patroon in de rect word gekopieerd. Je kan de cirkel in
 ![Schermafbeelding 2020-02-14 om 11 44 06](https://user-images.githubusercontent.com/45541885/74524550-87d9cd80-4f1f-11ea-8c41-76067eefe606.png)
 </details> 
 
+<details> 
+<summary> SVG text pattern </summary>
+
+### Een patroon voor de fill van een text
+Ik wilde een foto die de text zou vullen. Dit effect had ik hier gevonden: https://codepen.io/yoksel/full/fsdbu/ 
+
+De code lijkt heel erg op het patroon. In mijn pattern maak ik een image die dus de image aanmaakt die ik wil hebben als achtergrond. Vervolgens maak ik een text en zet ik de fill op de pattern/image. Je zou ook een patroon kunnen maken zoals ik hierboven heb gedaan en deze als een fill van een text meegeven. 
+
+Voor het gemak heb ik even alle styling in de html gezet. 
+```css
+	<svg width="300px" height="300px">
+		<pattern id="pattern-circles" x="0" y="0" width="300px" height="300px" patternUnits="userSpaceOnUse">
+			<image href="/img/borrelplank.jpg" width="300px" height="300px" ></image>
+		</pattern>
+		<text x="0" y="170" fill="url(#pattern-circles)" font-size="100">Hallo!</text>
+	</svg>
+```
+
+De text ziet er nu zo uit: 
+
+![Schermafbeelding 2020-02-14 om 12 06 26](https://user-images.githubusercontent.com/45541885/74526202-26b3f900-4f23-11ea-994c-97e366e19a59.png)
+
+</details>
