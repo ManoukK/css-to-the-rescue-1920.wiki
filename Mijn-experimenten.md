@@ -333,6 +333,7 @@ section:nth-of-type(2) div:nth-of-type(5):hover > article > * {
 ```
 
 Dit zijn de verschillende effecten:
+
 ![Schermafbeelding 2020-02-14 om 14 39 05](https://user-images.githubusercontent.com/45541885/74536183-d5623480-4f37-11ea-81f8-da2a10884219.png)
 ![Schermafbeelding 2020-02-14 om 14 39 11](https://user-images.githubusercontent.com/45541885/74536190-d85d2500-4f37-11ea-9b67-765b3b08487e.png)
 ![Schermafbeelding 2020-02-14 om 14 39 15](https://user-images.githubusercontent.com/45541885/74536199-dabf7f00-4f37-11ea-8480-31c11deec75a.png)
