@@ -62,7 +62,7 @@ nav path:nth-of-type(1n):not(:hover) {
 </details>
 
 <details> 
-<summary> Achtergrond met svg elementen </summary>
+<summary>Achtergrond met svg elementen </summary>
 
 ### Een patroon van svg
 
@@ -184,5 +184,24 @@ Helaas kan ik er geen screenshot van maken dus als je dat wilt zien zou je de si
 Ik zag ook dat je de cursor uit kan zetten door cursor: hidden. Misschien wil ik hier ook wat mee doen maar ik zag ook dat je de cursor kan animeren, wat mij misschien nog leuker lijkt!
 - https://codepen.io/Jan-Timon/pen/amkLWL
 - https://css-tricks.com/forums/topic/animated-cursor/
+</details>
+
+<details>
+<summary>Flexbox</summary>
+
+### Flexbox voor een responsive design
+
+Voor mijn site wilde ik gebruik maken van flexbox. Ik zat hier heel lang mee te puzzelen omdat het soms best vaag kan werken. 
+
+Ik dacht eerst dat ik op de articles zelf de display: flex moest plaatsen maar blijkbaar werkt het zo dat je flex in de parent moet zetten van waar jij flex op toe wilt passen. Dus ik had om alle articles een dic geplaatst. Nu werkte het nog niet omdat de articles block elementen zijn waardoor ze automatisch onder elkaar komen te staan. Dus moest ik ook nog display: inline-block gebruiken. 
+
+```css
+section > div {
+  display: flex;
+  display: inline-block;
+}
+```
+
+Dit wist ik allemaal niet meer vooral omdat we bij blok web met grid moesten werken dus ik ben wel blij dat ik dit heb toegepast. 
 
 </details>
