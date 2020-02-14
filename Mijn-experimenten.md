@@ -201,6 +201,11 @@ section > div {
   display: inline-block;
 }
 ```
+#### Zonder display: inline-block
+![Schermafbeelding 2020-02-14 om 13 31 20](https://user-images.githubusercontent.com/45541885/74531966-59afba00-4f2e-11ea-9b89-a6918502aaeb.png)
+
+#### Met display: inline-block
+![Schermafbeelding 2020-02-14 om 13 31 05](https://user-images.githubusercontent.com/45541885/74531967-5b797d80-4f2e-11ea-9a8e-f05942f1f285.png)
 
 Dit wist ik allemaal niet meer vooral omdat we bij blok web met grid moesten werken dus ik ben wel blij dat ik dit heb toegepast. 
 
