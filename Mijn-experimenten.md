@@ -1,6 +1,8 @@
 <details>
 <summary> SVG hover :not(:hover) </summary>
+
 ### Hoe ik begon 
+
 De titel vakjes zijn svg rects. Deze heb ik in dit online programmatje gemaakt https://editor.method.ac/
 Het kwam met allemaal ID's. Deze heb ik er afgehaald en heb ik de rects geselecteerd door deze selector (https://css-tricks.com/almanac/selectors/n/nth-of-type/)
 ```css
