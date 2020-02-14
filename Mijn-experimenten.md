@@ -345,7 +345,8 @@ Dit zijn de verschillende effecten:
 <summary>Custom scrollbar</summary>
 
 ### Custom scrollbar met kleur of foto's!
-Weer via de almanac kwam 
+Weer via de almanac kwam ik erachter dat je ook de scrollbar kon aanpassen. Hier heb ik ook mee gespeeld. In de vakantie wil ik nog passende afbeeldingen maken die ik erin kan zetten. 
+
 
 
 </details>
