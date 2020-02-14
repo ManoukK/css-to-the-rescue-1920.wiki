@@ -302,3 +302,41 @@ section:nth-of-type(1) div:hover article > * {
 ```
 Het is moeilijk om hiervan een screenshot te maken dus om deze animatie te zien raad ik je aan om naar mijn site te gaan.
 </details>
+
+<details>
+<summary>Backdrop filters</summary>
+
+### Onnodige backdrop filters toevoegen
+Ik kwam er ook achter dat je de achtergond van een element een filter kan geven die doorschijnt op het element wat eronder ligt. Hier word het goed laten zien met voorbeelden erbij: https://css-tricks.com/almanac/properties/b/backdrop-filter/
+
+Dit wilde ik ook zeker proberen omdat het het gewoon grappig vond! Dus nu heb ik in 1 section voor elk tekst element een achtergrond filter toegepast:
+```css
+section:nth-of-type(2) div:nth-of-type(1):hover > article > * {
+  backdrop-filter: hue-rotate(290deg);
+}
+
+section:nth-of-type(2) div:nth-of-type(2):hover > article > * {
+  backdrop-filter: saturate(20);
+}
+
+section:nth-of-type(2) div:nth-of-type(3):hover > article > * {
+  backdrop-filter: invert(1);
+}
+
+section:nth-of-type(2) div:nth-of-type(4):hover > article > * {
+  backdrop-filter: blur(10px);
+}
+
+section:nth-of-type(2) div:nth-of-type(5):hover > article > * {
+  backdrop-filter: grayscale(1);
+}
+```
+
+Dit zijn de verschillende effecten:
+![Schermafbeelding 2020-02-14 om 14 39 05](https://user-images.githubusercontent.com/45541885/74536183-d5623480-4f37-11ea-81f8-da2a10884219.png)
+![Schermafbeelding 2020-02-14 om 14 39 11](https://user-images.githubusercontent.com/45541885/74536190-d85d2500-4f37-11ea-9b67-765b3b08487e.png)
+![Schermafbeelding 2020-02-14 om 14 39 15](https://user-images.githubusercontent.com/45541885/74536199-dabf7f00-4f37-11ea-8480-31c11deec75a.png)
+![Schermafbeelding 2020-02-14 om 14 39 20](https://user-images.githubusercontent.com/45541885/74536206-deeb9c80-4f37-11ea-94e4-28992f401075.png)
+![Schermafbeelding 2020-02-14 om 14 39 25](https://user-images.githubusercontent.com/45541885/74536207-deeb9c80-4f37-11ea-8438-77a05d87793f.png)
+
+</details>
