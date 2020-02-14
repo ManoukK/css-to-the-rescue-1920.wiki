@@ -112,6 +112,7 @@ De text ziet er nu zo uit:
 
 <details> 
 <summary>Background clip</summary> 
+
 ### Background clip met tekst en img
 
 Zoals het effect hierboven met de text en svg wilde ik dit toch proberen zonder svg. Dat heb ik op deze manier gedaan. Eerst geef ik aan alle teksten binnen de article aan dat de achtergrond img bieten salade moet zijn. 
