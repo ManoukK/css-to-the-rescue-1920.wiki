@@ -269,5 +269,36 @@ Dit zijn de animaties die ik heb geprobeerd:
 ```
 
 De laatste heb ik in mijn code gehouden
+</details>
 
+<details>
+<summary>Card flip effect</summary> 
+
+### Card flip effect animatie
+
+Hier vond ik het card flip effect: https://css-tricks.com/almanac/properties/b/backface-visibility/ en dat wilde ik graag zelf proberen! Deze site hielp me verder met het effect: https://www.w3schools.com/howto/howto_css_flip_card.asp
+
+Ik had eerst het probleem dat mijn tekst ook in spiegelbeeld kwam te staan en met deze link had ik dat op gelost: https://stackoverflow.com/questions/3433641/flipping-inverting-mirroring-text-using-css-only Dat was ook echt 1 regel code
+```css
+transform: scaleX(-1);
+```
+
+Deze card flip effect had ik eerst op mijn articles zelf gezet. Hierdoor werd het effect wel heel trippy en werkte het niet helemaal lekker maar ik dacht dat het door de muis of iets kwam. Toen ik beter naar het voorbeeld ging kijken zag ik dat je een div om de article heen moet zetten om het effect goed te krijgen. Als je over de div hovert word de animatie op de article geactiveerd. Nu ik dit weet begrijp ik de fout ook die ik eerst maakte en waarom het zo reageerde. 
+
+Zo ziet nu de animatie eruit. Ik gebruik webkit omdat als ik het zonder doe word het niet getoond in chrome. 
+
+De transform zorgt ervoor dat de article op de y as 180 gedraaid word. Backface-visibility zorgt ervoor dat de achterkant nog zichtbaar is. Dit wil ik omdat ik de tekst, de borders en de image nog wel wil zien. 
+
+```css
+section:nth-of-type(1) div:hover > article {
+  -webkit-transform: rotateY(180deg);
+  -webkit-backface-visibility: visible;
+  -webkit-transition: 1s;
+} 
+
+section:nth-of-type(1) div:hover article > * {
+  transform: scaleX(-1);
+}
+```
+Het is moeilijk om hiervan een screenshot te maken dus om deze animatie te zien raad ik je aan om naar mijn site te gaan.
 </details>
