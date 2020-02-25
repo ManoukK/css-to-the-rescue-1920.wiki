@@ -37,4 +37,34 @@ section:nth-of-type(1) div:nth-of-type(5) > article {
 
 }
 ```
+
+### :root
+Met de root maak je bovenaan in je css een soort algemene stylesheet voor jezelf zodat je altijd dezelfde waardes gaat gebruiken. Ik wist al dat je daar kleur waardes in kon stoppen alleen ik wist niet dat je ook stroke diktes, fonts en noem maar op. Je kan echt een hele style guide hiermee maken wat heel handig is!
+```css
+:root {
+  --white: white;
+  --black: black;
+  --pink: #f886a8;
+  --orange: #fe8d6f;
+  --yellow: #fdc453;
+  --green: #dfdd6c;
+  --blue: #a0dde0;
+  --thinStroke: 0.3em;
+  --thicStroke: 1em;
+}
+```
+
+### :not()
+Met de :not() selector kan je eigenlijk aangeven wat je niet wilt hebben (of dat juist weer wel). Ik heb dit bijvoorbeeld toegepast op de hover. Wanneer er niet over een element word gehoverd word er  1 keer een animatie afgespeeld. Hierdoor krijg je ook de animatie te zien als je de pagina laad maar word deze selector ook aangesproken als iemand van een element af hoverd.
+ 
+```css
+body > h2 span:nth-of-type(1):not(:hover) {
+  animation-name: yellowToBlack
+}
+```
+
+### :target 
+
+### 
+
 # Properties
