@@ -70,12 +70,37 @@ body > h2 span:nth-of-type(1):not(:hover) {
 # Properties
 
 ### X en Y (svg)
+Je kan de positie van de vormen binnen een SVG aanpassen met x en y. Dit zijn letterlijk de x en y asses van de vorm binnen de SVG. De vormen beginnen altijd met een 0 waarde daar. Dan staan ze in de hoek van de SVG buiten beeld. Het duurde even voordat ik begreep dat je ze dus ook een x en y waarde mee moet geven. 
+```css
+body > svg > rect:nth-of-type(2) {
+  y: 3em;
+  x: 3em;
+}
+```
 
 ### CX en CY (svg)
+Cirkels daar in tegen werken anders dan rect's. Dat komt omdat ze rond zijn en dus een radius hebben. Hierdoor kan je niet zomaar de positie aanpassen met x en y maar moet je gebruik maken van cy en cx. 
+
+```css
+body > svg > circle {
+  cx: 35px; 
+  cy: 35px;
+}
+```
 
 ### R (svg)
+Je kan ook de radius aangeven van de cirkels in een SVG. Dat doe je met R. De afstand is van het midden van de cirkel tot de rand van de cirkel. 
+
+```css
+body > svg > circle {
+  cx: 35px; 
+  cy: 35px;
+  r: 10px;
+}
+```
 
 ### transition-delay 
+
 
 ### Display: flex
 
