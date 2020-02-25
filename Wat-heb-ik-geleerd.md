@@ -68,3 +68,31 @@ body > h2 span:nth-of-type(1):not(:hover) {
 ### 
 
 # Properties
+
+### X en Y (svg)
+
+### CX en CY (svg)
+
+### R (svg)
+
+### transition-delay 
+
+### Display: flex
+
+### -webkit-background-clip
+
+### -webkit-transform: rotateY en rotateX
+
+### transform: scale(2, 0.1)
+
+### backdrop-filter
+
+### cursor: url("/img/cursorSoup.png")
+
+### Keyframe animaties met from - to
+
+### Keyframe animatie met procenten
+
+### letter-spacing
+
+### 
