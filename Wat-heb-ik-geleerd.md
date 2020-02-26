@@ -100,13 +100,28 @@ body > svg > circle {
 ```
 
 ### transition-delay 
+Dit zorgt ervoor dat je een delay kan meegeven aan een transition. Standaard staat het op nul. Maar je kan het veranderen naar elke tijd in secondes. 
 
-
+```css
+nav label {
+  transition-delay: 1.5s;
+}
+```
 ### Display: flex
+Flex zorgt er voor dat je website flexibel word zonder media queries. Mijn fout was dat ik flex probeerde op de articles binnen een section. Maar je moet flex meegeven aan de parent. Dus in mijn geval moest ik flex meegeven aan de section. 
 
 ### -webkit-background-clip
+Met background-clip kan je controle hebben op de achtergrond kleur of foto. Je hebt veel verschillende opties. Ik heb nu gebruik gemaakt van text. Dit zorgt ervoor dat de foto of kleur die je als achtergrond hebt gezet nu als achtergrond van de tekst word. CSS maakt er een soort mask van de tekst waar je deze waarde aan meegeeft. Als je een achtergrond foto wilt op de tekst moet je er wel voor zorgen dat color transparant is. 
+
+```css
+section article > * {
+  color: transparent;
+  -webkit-background-clip: text;
+}
+```
 
 ### -webkit-transform: rotateY en rotateX
+Rotate zorgt ervoor dat je zelf kan bepalen hoe een item roteert. Je kan zoals de titel het al zegt roteren op de x of y as. Je kan ook
 
 ### transform: scale(2, 0.1)
 
