@@ -121,18 +121,72 @@ section article > * {
 ```
 
 ### -webkit-transform: rotateY en rotateX
-Rotate zorgt ervoor dat je zelf kan bepalen hoe een item roteert. Je kan zoals de titel het al zegt roteren op de x of y as. Je kan ook
+Rotate zorgt ervoor dat je zelf kan bepalen hoe een item roteert. Je kan zoals de titel het al zegt roteren op de x of y as. Je kan ook rotateZ gebruiken. Dit roteert vanuit het midden van het element. Je kan ook gebruik maken van rotate3d. Dit werkte in mijn browser niet en ik wil hier zo nog meer informatie over vinden. 
+
+```css
+@keyframes letterspacing {
+  from {letter-spacing: -3em;
+    transform: rotateY(0deg);
+  }
+  to {letter-spacing: 1em;
+    transform: rotateY(360deg);
+  }
+}
+```
 
 ### transform: scale(2, 0.1)
+Scale zorgt ervoor dat je het element kan schalen. ALs je bijvoorbeeld als waarde 2 meegeeft dan word het element 2 keer zo groot als wat het oorspronkelijk is. Je kan aan scale ook 2 waardes meegeven. De eerste waarde is de horizontale stretch en de tweede is de verticale stretch.
 
+```css 
+header:nth-of-type(3) h2 {
+  transform: scale(0.1, 4);
+}
+```
 ### backdrop-filter
+Backdrop filters zijn filters die je als achtergrond kan zetten zodat je bijvoorbeeld een element erachter ook nog kan zien. Het meest gebruikte is denk ik blur. Deze is nog vrij normaal met de rest. Je hebt veel verschillende filters. Stel je doet de filter op een tekst dan is de tekst zelf geen filter maar het achtergrond van de tekst dus de tekst blijft leesbaar. 
+
+```css
+section:nth-of-type(2) div:nth-of-type(1):hover > article > * {
+  backdrop-filter: hue-rotate(290deg);
+}
+```
 
 ### cursor: url("/img/cursorSoup.png")
+De cursor kan je aanpassen op activiteit of gewoon voor de hele website. Dit kan je doen door de cursor aan te spreken en in de url het gewenste plaatje mee te geven. Alleen png's en .cur werken op de cursors. Je moet altijd achter je custom cursor "auto" zetten zodat de cursor nog een fallback heeft als het plaatje niet kan laden.
+
+```css
+section:nth-of-type(1):hover{
+  cursor: url("/img/cursorSoup.png"), auto;
+}
+```
 
 ### Keyframe animaties met from - to
+Je kan animaties maken met keyframes. In de animaties kan je een from en to waarde meegeven. Zo hoef je niet na te denken over de tussenstappen die gemaakt hoeven te worden maar kan je heel simpel aangeven wat het begin punt en het eind punt moet zijn. 
+
+```css
+@keyframes pinkToWhite {
+  from {fill: var(--pink);
+        color: var(--pink);
+  }
+  to {fill: var(--white);}
+}
+```
 
 ### Keyframe animatie met procenten
+Je kan met de animaties ook de tussenstappen wel bepalen door gebruik te maken van procenten. Je begint bij 0% en eindigt altijd bij 100%. Voor elke procent kan je wat instellen waardoor je nu wel kan bepalen wat er binnen de animatie gebeurd. 
+
+```css
+@keyframes cursorAnimation {
+  0%{cursor: url("/img/cursor1.cur"), auto;}
+  20%{cursor: url("/img/cursor2.cur"), auto;}
+  40%{cursor: url("/img/cursor3.cur"), auto;}
+  60%{cursor: url("/img/cursor4.cur"), auto;}
+  80%{cursor: url("/img/cursor5.cur"), auto;}
+  100%{cursor: url("/img/cursor1.cur"), auto;}
+}
+```
 
 ### letter-spacing
+Met letter spacing kan je de ruimte tussen de letters instellen. Je kan de ruimte breder maken door positieve waardes te gebruiken maar je kan ook de ruimtes smaller maken door negatieve waardes toe te passen. 
 
 ### 
