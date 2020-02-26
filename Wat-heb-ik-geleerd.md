@@ -64,8 +64,13 @@ body > h2 span:nth-of-type(1):not(:hover) {
 ```
 
 ### :target 
+Target kan je gebruiken samen met een id en een # in de link. Als bijvoorbeeld in de link #blauw staat kan je in css iets doen met die informatie door target te gebruiken. Ik vind target nog een best lastig onderdeel en wil daar nog iets meer mee werken zodat ik het beter kan begrijpen. 
 
-### 
+```css
+[href="#blauw"]:visited, body:target {
+  background-color: var(--blue);
+}
+```
 
 # Properties
 
@@ -189,4 +194,80 @@ Je kan met de animaties ook de tussenstappen wel bepalen door gebruik te maken v
 ### letter-spacing
 Met letter spacing kan je de ruimte tussen de letters instellen. Je kan de ruimte breder maken door positieve waardes te gebruiken maar je kan ook de ruimtes smaller maken door negatieve waardes toe te passen. 
 
-### 
+### animation-direction: alternate;
+Als je een animatie gebruikt zul je merken dat de animatie weer bij 0% begint als het af is. Dit wil je niet altijd hebben waardoor je gebruik kan maken van alternate. Dit zorgt ervoor dat de animatie weer van 100% terug gaat naar 0% waardoor (in sommige gevallen) de animatie soepel verloopt. 
+
+```css
+section:nth-of-type(3) div:nth-of-type(2):hover > article {
+  animation: warpAnimation 1s infinite;
+  animation-direction: alternate;
+}
+```
+
+### -webkit-transform: skew(-30deg, -30deg)
+Skew geeft een soort warp effect. Het is moeilijk uit te leggen en ziet er ook best gek uit. Eigenlijk worden de hoeken van het element van de ene kant naar de andere kant gedraaid. Dit kan zowel op de x as als de y as. In de titel heb ik beide gecombineerd. 
+
+```css
+@keyframes warpAnimation {
+  0% {
+    -webkit-transform: skew(30deg, 30deg);
+  }
+  100% {
+    -webkit-transform: skew(-30deg, -30deg);
+  }
+}
+```
+
+### transform: translate(10em, -30em);
+Met translate kan je het element op een andere plek zetten zonder dat de omliggende elementen daar last van hebben. Zo heb ik deze div op een andere plek gezet en verschuiven de andere div's niet ondanks dat het in een flexbox zit.
+
+```css
+section:nth-of-type(3) div:nth-of-type(4):hover > article {
+  transform: translate(10em, -30em);
+}
+```
+
+# Overig
+
+### Animatie op een cursor zetten 
+Je kan een animatie op een cursor zetten waardoor jouw cursor "beweegt". Je kan hier heel veel mee doen. Ik heb gekozen voor een cursor met bewegende kleuren. Deze cursor heb ik helemaal zelf gemaakt en ingevuld.
+
+```css
+html {
+  animation: cursorAnimation 0.25s infinite;
+}
+
+@keyframes cursorAnimation {
+  0%{cursor: url("/img/cursor1.cur"), auto;}
+  20%{cursor: url("/img/cursor2.cur"), auto;}
+  40%{cursor: url("/img/cursor3.cur"), auto;}
+  60%{cursor: url("/img/cursor4.cur"), auto;}
+  80%{cursor: url("/img/cursor5.cur"), auto;}
+  100%{cursor: url("/img/cursor1.cur"), auto;}
+}
+```
+
+### De kracht van * 
+Ik liep een tijdje erg te stoeien om alle elementen binnen een parent aan te spreken. Ik had eerst elk element los aangesproken maar dat kan natuurlijk veel korter! Na wat googlen kwam ik er achter dat je met * alle elementen aan kan spreken binnen een parent element. Precies wat ik zocht. 
+
+```css
+section:nth-of-type(2) div:hover > article > * {
+  color: var(--black);
+}
+```
+
+### Meerdere transforms op een element
+Ik wilde op een element meerdere transforms toepassen. Het werkte gek genoeg alleen niet. Na wat googlen kwam ik er dus achter dat je niet meerdere transform's op 1 element kan zetten zoals ik hieronder eerst deed. Als je dat wilt moet de de transform's combineren zoals ik nu heb. Nu zitten rotate en scale samen en werken ze allebei. 
+
+```css
+@keyframes rotateAndScale {
+  from {
+    transform: rotate(0deg) scale(1);
+    /* transform: scale(1); */
+  }
+  to {
+    transform: rotate(10deg) scale(1.5);
+    /* transform: scale(1.5); */
+  }
+}
+```
