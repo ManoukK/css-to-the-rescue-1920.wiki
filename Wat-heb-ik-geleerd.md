@@ -271,3 +271,14 @@ Ik wilde op een element meerdere transforms toepassen. Het werkte gek genoeg all
   }
 }
 ```
+
+### Darkmode
+Je kan in css je hele styling aanpassen op basis van darkmode. CSS kijkt dan naar jouw settings en kijkt of je darkmode aan heb staan. Zo ja, dan kan je een andere styling voor jouw website meegeven. In mijn code heb ik het even gefaked maar ik heb ook een stukje erin die wel echt kijkt naar de settings. Die ziet er zo uit: 
+
+```css
+@media (prefers-color-scheme: dark) {
+
+}
+```
+
+Tot nu toe word het nog niet overal support.
