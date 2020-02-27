@@ -517,3 +517,79 @@ Op de g moest ik de animatie zetten. Mijn eerste fout was dat ik dat deed op de 
 Toen heb ik het maar op gegeven.
 
 </details>
+
+<details>
+<summary>Darkmode </summary>
+Een van de eisen die ik had was darkmode en ik had aan het begin nog wat moeite om het werkend te krijgen. 
+
+Ik gebruikte eerst een checkbox en een :target door elkaar wat eigenlijk niet zo handig was. Dat was al mijn eerste fout want ik hoefde alleen een linkje te maken die de target aansprak. Toen ik dat eenmaal door had kreeg ik het al vrij snel onder de knie. 
+
+Ik had een target op de body, head en html. Ik had eerst wat moeite met het aanspreken van de body maar toen ging ik weer even de aanspreek-tekens lezen van css en toen had ik het door. 
+
+Nu heb ik een light, grey en darkmode toegepast met verschillende kleuren paletten. 
+
+```css
+/* darkmode (neon)*/
+body:target {
+  --white: black;
+  --black: white;
+  --pink: #ff0099;
+  --orange: #ff6600;
+  --yellow: #f3f315;
+  --green: #83f52c;
+  --blue: #6e0dd0;
+  --thinStroke: 0.3em;
+  --thicStroke: 1em;
+}
+
+/* greymode (grijs achtige kleuren)*/
+head:target ~ body {
+  --white: #cccccc;
+  --black: #323232;
+  --pink: #ee6677;
+  --orange: #aa3377;
+  --yellow: #ccbb44;
+  --green: #228833;
+  --blue: #66ccee;
+  --thinStroke: 0.3em;
+  --thicStroke: 1em;
+}
+
+/* lightmode (pastel)*/
+html:target > body {
+  --white: white;
+  --black: black;
+  --pink: #f886a8;
+  --orange: #fe8d6f;
+  --yellow: #fdc453;
+  --green: #dfdd6c;
+  --blue: #a0dde0;
+  --thinStroke: 0.3em;
+  --thicStroke: 1em;
+}
+```
+
+![Schermafbeelding 2020-02-27 om 11 41 22](https://user-images.githubusercontent.com/45541885/75437277-45b87f00-5956-11ea-803b-b21fd4143015.png)
+
+![Schermafbeelding 2020-02-27 om 11 41 45](https://user-images.githubusercontent.com/45541885/75437284-47824280-5956-11ea-9de1-d622cecab317.png)
+
+![Schermafbeelding 2020-02-27 om 11 41 51](https://user-images.githubusercontent.com/45541885/75437292-49e49c80-5956-11ea-8a76-aee6b2f08347.png)
+
+Je kan ook zonder de toggle werken. Dan werk je met de instellingen van iemand. Dat doe je op deze manier. Mijn probleem was eerst dat ik een root nog om de kleuren had gezet. Dit hoefde niet in de code hierboven en dus ook niet hier. 
+```css
+/* https://css-tricks.com/dark-modes-with-css/ */
+@media (prefers-color-scheme: dark) {
+  --white: black;
+  --black: white;
+  --pink: #f886a8;
+  --orange: #fe8d6f;
+  --yellow: #fdc453;
+  --green: #dfdd6c;
+  --blue: #a0dde0;
+  --thinStroke: 0.3em;
+  --thicStroke: 1em;
+}
+```
+Ik kan niet testen of het echt werkt. Dat moet ik nog even bij iemand anders doen (ik heb een oude versie waarin het niet werkt)
+
+</details>
