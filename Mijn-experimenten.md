@@ -520,6 +520,9 @@ Toen heb ik het maar op gegeven.
 
 <details>
 <summary>Darkmode </summary>
+
+### Dark, grey en lightmode
+
 Een van de eisen die ik had was darkmode en ik had aan het begin nog wat moeite om het werkend te krijgen. 
 
 Ik gebruikte eerst een checkbox en een :target door elkaar wat eigenlijk niet zo handig was. Dat was al mijn eerste fout want ik hoefde alleen een linkje te maken die de target aansprak. Toen ik dat eenmaal door had kreeg ik het al vrij snel onder de knie. 
