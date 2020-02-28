@@ -582,15 +582,17 @@ Je kan ook zonder de toggle werken. Dan werk je met de instellingen van iemand. 
 ```css
 /* https://css-tricks.com/dark-modes-with-css/ */
 @media (prefers-color-scheme: dark) {
-  --white: black;
-  --black: white;
-  --pink: #f886a8;
-  --orange: #fe8d6f;
-  --yellow: #fdc453;
-  --green: #dfdd6c;
-  --blue: #a0dde0;
-  --thinStroke: 0.3em;
-  --thicStroke: 1em;
+  :root {
+    --white: white;
+    --black: black;
+    --pink: #f886a8;
+    --orange: #fe8d6f;
+    --yellow: #fdc453;
+    --green: #dfdd6c;
+    --blue: #a0dde0;
+    --thinStroke: 0.3em;
+    --thicStroke: 1em;
+  } 
 }
 ```
 Ik kan niet testen of het echt werkt. Dat moet ik nog even bij iemand anders doen (ik heb een oude versie waarin het niet werkt)
