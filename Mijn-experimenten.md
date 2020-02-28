@@ -578,7 +578,7 @@ html:target > body {
 
 ![Schermafbeelding 2020-02-27 om 11 41 51](https://user-images.githubusercontent.com/45541885/75437292-49e49c80-5956-11ea-8a76-aee6b2f08347.png)
 
-Je kan ook zonder de toggle werken. Dan werk je met de instellingen van iemand. Dat doe je op deze manier. Mijn probleem was eerst dat ik een root nog om de kleuren had gezet. Dit hoefde niet in de code hierboven en dus ook niet hier. 
+Je kan ook zonder de toggle werken. Dan werk je met de instellingen van iemand. Dat doe je op deze manier:
 ```css
 /* https://css-tricks.com/dark-modes-with-css/ */
 @media (prefers-color-scheme: dark) {
